@@ -2,14 +2,7 @@
   <h2> 🎮 Sobre mim</h2>
  
 <pre>
-   function main() {
-     std::string name = "Thalles Vitor";
-     std::string type = "Programmer";
-     std::string owner_company = "Gaming Link Studios";
-     std::string location = "Brazil";
-     std::string languages[] = {"C++", "C#", "LUA", "PHP"};
-     std::string waiting_langauges[] = {""};
-   }
+   Me chamo Thalles Vitor, tenho 22 anos de idade e atualmente trabalho como Desenvolvedor de Jogos
 </pre>
   
 <div style="display:inline-block;">
@@ -23,10 +16,8 @@
 </h3>
   
 <div style="display:inline-block;">
-   <img height="52em" src="https://user-images.githubusercontent.com/42747200/46140125-da084900-c26d-11e8-8ea7-c45ae6306309.png">
-   <img height="52em" src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Lua-Logo.svg/1200px-Lua-Logo.svg.png">
-   <img height="52em" src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Visual_Studio_Icon_2019.svg/2060px-Visual_Studio_Icon_2019.svg.png">
-   <img height="52em" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Visual_Studio_Code_1.35_icon.svg/1024px-Visual_Studio_Code_1.35_icon.svg.png">
+   <img height="52em" src="[https://user-images.githubusercontent.com/42747200/46140125-da084900-c26d-11e8-8ea7-c45ae6306309.png](https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/csharp.webp)">
+   <img height="52em" src="[https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Lua-Logo.svg/1200px-Lua-Logo.svg.png](https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/ISO_C%2B%2B_Logo.svg/1920px-ISO_C%2B%2B_Logo.svg.png)">
 </div>
 <h2>
   Github Estatísticas
