@@ -16,8 +16,8 @@
 </h3>
   
 <div style="display:inline-block;">
-   <img height="52em" src="https://user-images.githubusercontent.com/42747200/46140125-da084900-c26d-11e8-8ea7-c45ae6306309.png](https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/csharp.webp">
-   <img height="52em" src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Lua-Logo.svg/1200px-Lua-Logo.svg.png](https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/ISO_C%2B%2B_Logo.svg/1920px-ISO_C%2B%2B_Logo.svg.png">
+   <img height="52em" src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/csharp.webp">
+   <img height="52em" src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/ISO_C%2B%2B_Logo.svg/1920px-ISO_C%2B%2B_Logo.svg.png">
 </div>
 <h2>
   Github Estatísticas
