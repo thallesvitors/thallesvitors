@@ -19,11 +19,7 @@
    <img height="52em" src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/csharp.webp">
    <img height="52em" src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/ISO_C%2B%2B_Logo.svg/1920px-ISO_C%2B%2B_Logo.svg.png">
 </div>
-<h2>
-  Github Estatísticas
-</h2>
-   <a href="https://github.com/thallesvitors">
-  <img height="125em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thallesvitors&layout=compact&langs_count=8&theme=white"/>
+
 <h2>Mídias Sociais:</h2>
   <div style="display:inline-block;">
    <a href="https://www.facebook.com/thallesvitors/"><img height="52em" src="https://cdn.icon-icons.com/icons2/2429/PNG/512/facebook_logo_icon_147291.png"></a>
