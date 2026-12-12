@@ -18,8 +18,6 @@ I'm **Thalles Vitor**, a Brazilian game developer and founder of **[gaminglinkst
 - 🌎 Languages: Portuguese (native), English
 ---
 
-## Tech stack
-
 **Languages**<br/>
 <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white"/>
 <img src="https://img.shields.io/badge/C%23-239120?style=flat&logo=unity&logoColor=white"/>
