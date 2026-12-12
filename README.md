@@ -1,4 +1,10 @@
 <p align="center">
+  <a href="https://gaminglinkstudios.com">
+    <img src="https://imgur.com/a/ALHHP5w" alt="Gaming Link Studios" />
+  </a>
+</p>
+
+<p align="center">
   <a href="mailto:contatothallesvitor@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://gaminglinkstudios.com"><img src="https://img.shields.io/badge/M9.GG-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="M9.GG"/></a>
   <a href="https://www.youtube.com/@thallesvitors"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
