@@ -1,24 +1,53 @@
-<h3> Olá! 😳
-  <h2> 🎮 Sobre mim</h2>
- 
-<pre>
-   Me chamo Thalles Vitor, tenho 22 anos de idade e atualmente trabalho como Desenvolvedor de Jogos
-</pre>
-  
-<div style="display:inline-block;">
-<img height="295em" width="400px" src="https://i.gifer.com/origin/f4/f4b334dae448cdf38e79cf8a1f254f51.gif">
-  
-<img height="295em" width="400px" src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/19f1535b-749b-4a8e-8640-d429f027cd3c/de04f5f-61a4ed30-0269-4b7d-bf90-85c046193478.gif?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiJcL2ZcLzE5ZjE1MzViLTc0OWItNGE4ZS04NjQwLWQ0MjlmMDI3Y2QzY1wvZGUwNGY1Zi02MWE0ZWQzMC0wMjY5LTRiN2QtYmY5MC04NWMwNDYxOTM0NzguZ2lmIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.CLEU3cu8m4v-1KBoYaUXJUKTuZI7WVWuNn1xo7uGUQY">
-</div>
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2800&pause=600&color=E0234E&center=true&vCenter=true&width=720&lines=Hi%2C+I'm+Nailson+Santos+%F0%9F%91%8B;Full-Stack+Developer+%C2%B7+10%2B+years;TypeScript+%C2%B7+NestJS+%C2%B7+Next.js;Co-Founder+%40+M9.GG" alt="Typing SVG" />
+  </a>
+</p>
 
-<h2></h2>
-<h3>Linguagens e Ferramentas:
-</h3>
-  
-<div style="display:inline-block;">
-   <img height="52em" src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/webp/csharp.webp">
-   <img height="52em" src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/ISO_C%2B%2B_Logo.svg/1920px-ISO_C%2B%2B_Logo.svg.png">
-</div>
-  
- ![Snake animation](https://github.com/thallesvitors/thallesvitors/blob/output/github-contribution-grid-snake.svg)
-  
+<p align="center">
+  <a href="mailto:support@m9.gg"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://m9.gg"><img src="https://img.shields.io/badge/M9.GG-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="M9.GG"/></a>
+  <a href="https://www.youtube.com/@ofc_m9"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
+</p>
+
+---
+
+## About me
+
+I'm **Thalles Vitor**, a Brazilian game developer and founder of **[gaminglinkstudios.com](https://gaminglinkstudios.com])**.
+
+- 🌎 Languages: Portuguese (native), English
+---
+
+## Tech stack
+
+**Languages**<br/>
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
+
+**Frontend**<br/>
+-
+
+**Backend**<br/>
+-
+
+**Payments, integrations & observability**<br/>
+<img src="https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pix_(Efí)-32BCAD?style=flat-square&logo=pix&logoColor=white"/>
+
+---
+
+## Experience
+
+<table>
+  <tr>
+    <td width="72" align="center" valign="middle">
+      <a href="https://gaminglinkstudios.com.com/"><img src="https://media.licdn.com/dms/image/v2/D4D0BAQFpIkBHqOIKeg/company-logo_100_100/company-logo_100_100/0/1664397846608/gaming_link_studios_logo?e=1798675200&v=beta&t=PrrmXZxRoJTAPx7gwxti_AVcWSs9WNQhACCwwd1dd6c" width="56" height="56" alt="Gaming Link Studios"/></a>
+    </td>
+    <td valign="middle">
+      <b>Founder</b> · <b>Gaming Link Studios</b> · Full-time<br/>
+      <sub>United and conected per a world of anime.</sub><br/>
+      <code>Game Development</code> <code>Web Development</code>
+    </td>
+  </tr>
+</table>
