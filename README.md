@@ -25,10 +25,10 @@ I'm **Thalles Vitor**, a Brazilian game developer and founder of **[gaminglinkst
 <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
 
 **Frontend**<br/>
--
+<img src="https://img.shields.io/badge/-ReactJs-61DAFB?logo=react&logoColor=white&style=for-the-badge"/>
 
 **Backend**<br/>
--
+<img src="https://img.shields.io/badge/node.js-339933?style=for-the-badge&logo=Node.js&logoColor=white"/>
 
 **Payments, integrations & observability**<br/>
 <img src="https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white"/>
