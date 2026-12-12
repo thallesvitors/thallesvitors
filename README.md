@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://gaminglinkstudios.com">
-    <img src="https://imgur.com/a/ALHHP5w" alt="Gaming Link Studios" />
+    <img src="https://i.imgur.com/AsfuAHq.png" alt="Gaming Link Studios" />
   </a>
 </p>
 
