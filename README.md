@@ -41,10 +41,23 @@ I'm **Thalles Vitor**, a Brazilian game developer and founder of **[gaminglinkst
 <table>
   <tr>
     <td width="72" align="center" valign="middle">
-      <a href="https://gaminglinkstudios.com.com/"><img src="https://i.imgur.com/7blwWNe.png" width="56" height="56" alt="Gaming Link Studios"/></a>
+      <a href="https://thallesvitor.pages.dev/"><img src="https://i.imgur.com/yieBYlM.png" width="56" height="56" alt="Gaming Link Studios"/></a>
     </td>
     <td valign="middle">
-      <b>Founder</b> · <b>Gaming Link Studios</b> · Full-time<br/>
+      <b>Founder</b> · <b>Thalles Developer</b> · 2022<br/>
+      <sub>-</sub><br/>
+      <code>Software Development</code> <code>Web Development</code>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="72" align="center" valign="middle">
+      <a href="https://gaminglinkstudios.com/"><img src="https://i.imgur.com/7blwWNe.png" width="56" height="56" alt="Gaming Link Studios"/></a>
+    </td>
+    <td valign="middle">
+      <b>Founder</b> · <b>Gaming Link Studios</b> · 2022<br/>
       <sub>United and conected per a world of anime.</sub><br/>
       <code>Game Development</code> <code>Web Development</code>
     </td>
