@@ -41,7 +41,7 @@ I'm **Thalles Vitor**, a Brazilian game developer and founder of **[gaminglinkst
 <table>
   <tr>
     <td width="72" align="center" valign="middle">
-      <a href="https://gaminglinkstudios.com.com/"><img src="https://media.licdn.com/dms/image/v2/D4D0BAQFpIkBHqOIKeg/company-logo_100_100/company-logo_100_100/0/1664397846608/gaming_link_studios_logo?e=1798675200&v=beta&t=PrrmXZxRoJTAPx7gwxti_AVcWSs9WNQhACCwwd1dd6c" width="56" height="56" alt="Gaming Link Studios"/></a>
+      <a href="https://gaminglinkstudios.com.com/"><img src="https://i.imgur.com/7blwWNe.png" width="56" height="56" alt="Gaming Link Studios"/></a>
     </td>
     <td valign="middle">
       <b>Founder</b> · <b>Gaming Link Studios</b> · Full-time<br/>
